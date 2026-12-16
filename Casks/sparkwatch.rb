@@ -1,6 +1,6 @@
 cask "sparkwatch" do
-  version "0.3.13"
-  sha256 "fe111e61560a6a1ced09d79c6c4e06f106cd792d49c6b6bedf684c3dc7b68174"
+  version "0.3.14"
+  sha256 "9fac497cbe49548096e172661b447a4dba0444076da492ec3c8eabae0d19bcde"
 
   url "https://github.com/greatyingzi/sparkwatch/releases/download/v#{version}/SparkWatch-#{version}.dmg"
   name "SparkWatch"
