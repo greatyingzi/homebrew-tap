@@ -12,9 +12,9 @@
     "template": "Scripts/cask-template.rb"
   },
   {
-    "cask": "decaf",
-    "repo": "greatyingzi/decaf",
-    "asset": "Decaf-{v}.zip",
+    "cask": "stamina",
+    "repo": "greatyingzi/stamina",
+    "asset": "Stamina-{v}.zip",
     "template": "scripts/cask-template.rb"
   }
 ]
