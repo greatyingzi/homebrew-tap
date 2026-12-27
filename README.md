@@ -7,6 +7,7 @@ application, so nothing here needs a repository (or a workflow) per app.
 brew tap greatyingzi/tap
 brew install --cask sparkwatch      # menu bar monitor for a DGX Spark fleet
 brew install --cask macfan          # menu bar fan control / AppleSMC utility
+brew install --cask decaf             # menu bar keep-awake app with lid-close helper
 ```
 
 Upgrade with `brew upgrade --cask <name>`; `brew uninstall --cask <name>` removes

@@ -10,5 +10,11 @@
     "repo": "greatyingzi/sparkwatch",
     "asset": "SparkWatch-{v}.dmg",
     "template": "Scripts/cask-template.rb"
+  },
+  {
+    "cask": "decaf",
+    "repo": "greatyingzi/decaf",
+    "asset": "Decaf-{v}.zip",
+    "template": "scripts/cask-template.rb"
   }
 ]
