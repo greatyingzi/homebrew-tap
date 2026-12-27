@@ -1,6 +1,6 @@
 cask "stamina" do
-  version "0.2.3"
-  sha256 "efde6d6e42ec1b48bc3fa6d8472186d17f9a0b431ca204de6b2ef0032570febd"
+  version "0.2.4"
+  sha256 "6b322eca2a3ae2e9dbf5dfe6a9125b878b24e215825dd3aa714e1c299af59d1b"
 
   url "https://github.com/greatyingzi/stamina/releases/download/v#{version}/Stamina-#{version}.zip"
   name "Stamina"
