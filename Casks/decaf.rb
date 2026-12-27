@@ -1,6 +1,6 @@
 cask "decaf" do
-  version "0.1.0"
-  sha256 "2d1852f4a4b531e18fa111be5f0ea71e108ed2438a05fa0ef29ce903471f42f6"
+  version "0.1.1"
+  sha256 "9b14e4538269b41a7c68f3ab84a18d9d24019924018398382c143615cc1f2c72"
 
   url "https://github.com/greatyingzi/decaf/releases/download/v#{version}/Decaf-#{version}.zip"
   name "Decaf"
