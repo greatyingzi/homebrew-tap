@@ -1,10 +1,10 @@
 cask "stamina" do
-  version "0.2.12"
-  sha256 "cd92b579c2787f2a0460bb663d88f9067cdcca66b73f8030935846c29ffe316e"
+  version "0.2.16"
+  sha256 "f9d636f01aeac7c0320f31e9933f8709a4c00907801f7057b5f72d9a93a049b2"
 
   url "https://github.com/greatyingzi/stamina/releases/download/v#{version}/Stamina-#{version}.zip"
   name "Stamina"
-  desc "Menu bar app: External Only, 85/80 charging band, Awake, Fans"
+  desc "Menu bar app: keep awake, limit charging (85/80), control fans"
   homepage "https://github.com/greatyingzi/stamina"
 
   livecheck do
@@ -20,9 +20,9 @@ cask "stamina" do
 
       xattr -dr com.apple.quarantine /Applications/Stamina.app
 
-    After installing/updating, install the shared root helper (wire version 4;
-    Awake lid control, 85/80 charging band with CH0I discharge, Fans) from
-    Settings → General → Install helper… (one administrator password), or run:
+    After the first launch, install the shared root helper (Awake lid control,
+    Charging limit, Fans) from Settings → General → Install helper… (one
+    administrator password), or run:
 
       sudo /Applications/Stamina.app/Contents/Resources/install-helper.sh
 
@@ -30,10 +30,8 @@ cask "stamina" do
     Stamina's helper lives at /Library/LaunchDaemons/com.greatyingzi.stamina.helper.plist
     (root-owned). Uninstall steps are in the project README.
 
-    Only one charge controller should run: turn off AlDente / BatFi limits,
-    Optimized Battery Charging and any macOS 26.4+ native charge limit when
-    using Stamina's Charging module. External Only is OFF by default and
-    requires an external display.
+    If AlDente is installed, turn off its charge limit or quit it; only one
+    charge controller should run.
   EOS
 
   zap trash: [
